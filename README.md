@@ -3,9 +3,10 @@
 ###### best on dark mode…
 
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=sHarkieeii%2Fgithub-visitors-badge&label=george%20jrs&labelColor=%23797462&countColor=%239f9e72&style=flat&labelStyle=lower)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=sHarkieeii%2Fgithub-visitors-badge&label=george%20jrs%20%E2%99%A1&labelColor=%23575a59&countColor=%23a2aa95&style=flat-square&labelStyle=lower)
 
-<img width="300" height="400" alt="Untitled218_20261118002132" src="https://github.com/user-attachments/assets/0e5cfc1e-0b65-48d3-b02a-8f3ddf139231" />
+<img width="400" height="320" alt="Untitled230_20261203193252" src="https://github.com/user-attachments/assets/3dd12f22-6e38-408e-86ff-824d9faad501" />
+
 
 
 
@@ -52,8 +53,9 @@
   <tr>
     <td width="50%">
       
-  <img width="500" height="600" alt="Untitled217_20261118000444" src="https://github.com/user-attachments/assets/ace01e58-2416-4a4f-a89a-46203fd683c1" />
-    </td>
+  <img width="600" height="400" alt="Untitled231_20261203193856" src="https://github.com/user-attachments/assets/0fee63fe-91c6-49b4-b4e2-e1fb91608418" />
+
+  </td>
     <td width="70%">
       <p>
       
